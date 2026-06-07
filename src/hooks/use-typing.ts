@@ -10,7 +10,10 @@ export const useTyping = (text: string, startDelay = 1000, speed = 48) => {
             const tick = setInterval(() => {
                 i++;
                 setDisplayed(text.slice(0, i));
-                if (i >= text.length) { clearInterval(tick); setDone(true); }
+                if (i >= text.length) {
+                    clearInterval(tick);
+                    setDone(true);
+                }
             }, speed);
             return () => clearInterval(tick);
         }, startDelay);

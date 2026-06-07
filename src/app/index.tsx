@@ -1,10 +1,12 @@
 import { PaperAirplaneIcon } from '@heroicons/react/24/outline';
 import { destaques, perfil } from '../data/profile';
-import { SectionTitle } from './atoms';
-import { Breadcrumb, TabBar } from './chrome';
-import { useTyping } from './hooks';
+
+import { useTyping } from '../hooks/use-typing';
+import { Breadcrumb } from './breadcrumb';
 import { GithubIcon, LinkedInIcon } from './icons';
-import { ProjectRow } from './ProjectRow';
+import { ProjectRow } from './project-row';
+import { SectionTitle } from './section-title';
+import { TabBar } from './tab-bar';
 
 export const AppRoute = () => {
     const explorandoText = perfil.techs.join(', ');
@@ -83,7 +85,7 @@ export const AppRoute = () => {
                         style={{ animation: 'fadeSlideUp 0.4s ease-out 0.42s both' }}
                     >
                         <span className="text-sky-500">const</span>{' '}
-                        <span className="text-orange-300">explorando</span>{' '}
+                        <span className="text-orange-300">techs</span>{' '}
                         <span className="text-neutral-600">=</span>{' '}
                         <span className="text-emerald-600">'</span>
                         <span className="text-orange-400">{typedText}</span>
