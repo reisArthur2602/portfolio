@@ -7,26 +7,17 @@ export const perfil = {
     links: {
         github: 'https://github.com/reisArthur2602',
         linkedin: 'https://linkedin.com/in/reisArthur2602',
-        email: 'arthurdesouzareis222@gmail.com',
+        email: 'contato.arthurreis222@gmail.com',
     },
 };
-
-
 
 export const destaques: Projeto[] = [
     {
         nome: 'notafacil',
-        descricao: 'sistema de solicitação de nota fiscal',
+        descricao: 'ferramenta interna para solicitação de nota fiscal',
         techs: ['next', 'postgreSQL', 'react', 'node'],
         status: 'ativo',
         demo: 'https://notafacil.mastertelecom-claro.com.br/',
-    },
-    {
-        nome: 'certiBR',
-        descricao: 'landing page para uma página de venda de certificados digitais',
-        techs: ['next', 'postgreSQL', 'react', 'node'],
-        status: 'ativo',
-        demo: 'https://advogados.mastertelecom-claro.com.br/',
     },
     {
         nome: 'flex clube de descontos',
@@ -36,17 +27,17 @@ export const destaques: Projeto[] = [
         demo: 'https://parceiros.flexclube.com.br/',
     },
     {
-        nome: 'meuExame',
+        nome: 'meuLaudo',
         descricao: 'plataforma de entrega de exames online',
         techs: ['next', 'postgreSQL', 'react', 'node'],
         status: 'ativo',
-        demo: 'https://meuxame.centromedicoroma.com.br/',
+        demo: 'https://meuexame.centromedicoroma.com.br/',
     },
     {
-        nome: 'lawOffice',
-        descricao: 'sistema de gestão de processos jurídicos',
+        nome: 'processo',
+        descricao: 'sistema de gestão de processos jurídicos interno',
         techs: ['next', 'postgreSQL'],
         status: 'ativo',
-        demo: 'https://advogados.grupomaster-rj.com.br/',
+        demo: 'https://processo.mastertelecom-claro.com.br/',
     },
 ];
